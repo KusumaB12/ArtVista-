@@ -1,0 +1,7 @@
+Flask==3.0.0
+pymongo==4.6.0
+python-dotenv==1.0.0
+pyjwt==2.8.0
+flask-cors==4.0.0
+werkzeug==3.0.0
+razorpay==1.5.0

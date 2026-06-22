@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ArtVista Deep Dark Theme Palette -->
+    <color name="bg_main">#0D0D15</color>
+    <color name="bg_surface">#161622</color>
+    <color name="bg_card">#1E1E2D</color>
+
+    <color name="primary_pink">#FF3B5C</color>
+    <color name="accent_purple">#8E8E93</color>
+
+    <color name="text_high">#FFFFFF</color>
+    <color name="text_medium">#A0A0B0</color>
+    <color name="text_low">#606070</color>
+
+    <color name="error_red">#FF453A</color>
+    <color name="divider">#2C2C3E</color>
+
+    <!-- Legacy / Missing Colors required by layouts -->
+    <color name="primary_warm">#FF3B5C</color> <!-- Aliased to primary_pink -->
+    <color name="background_dark">#0D0D15</color> <!-- Aliased to bg_main -->
+    <color name="surface_dark">#161622</color> <!-- Aliased to bg_surface -->
+    <color name="text_light">#FFFFFF</color> <!-- Aliased to white -->
+    <color name="text_grey_light">#A0A0B0</color> <!-- Aliased to text_medium -->
+    <color name="light_gray">#D3D3D3</color>
+    <color name="gray">#808080</color>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Painting</item>
+        <item>Sculpture</item>
+        <item>Photography</item>
+        <item>Digital Art</item>
+        <item>Drawing</item>
+        <item>Illustration</item>
+        <item>Printmaking</item>
+        <item>Mixed Media</item>
+        <item>Ceramics</item>
+        <item>Jewelry</item>
+        <item>Other</item>
+    </string-array>
+</resources>

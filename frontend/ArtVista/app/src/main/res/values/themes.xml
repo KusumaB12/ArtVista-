@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ArtVista" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Main theme colors -->
+        <item name="colorPrimary">@color/primary_pink</item>
+        <item name="colorPrimaryDark">@color/bg_main</item>
+        <item name="colorAccent">@color/primary_pink</item>
+
+        <!-- Customize your theme here. -->
+        <item name="android:windowBackground">@color/bg_main</item>
+        <item name="android:textColorPrimary">@color/text_high</item>
+        <item name="android:textColorSecondary">@color/text_medium</item>
+
+        <!-- Fix for Edittext typing color and Toolbar menu color -->
+        <item name="editTextColor">@color/white</item>
+        <item name="android:editTextColor">@color/white</item>
+        <item name="actionMenuTextColor">@color/white</item>
+        <item name="android:actionMenuTextColor">@color/white</item>
+
+        <!-- Appearance of the overflow menu (3 dots menu) -->
+        <item name="actionBarPopupTheme">@style/ThemeOverlay.App.PopupMenu</item>
+        <item name="popupTheme">@style/ThemeOverlay.App.PopupMenu</item>
+
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNavigationView</item>
+    </style>
+
+    <!-- Theme for the popup menu to ensure text is visible -->
+    <style name="ThemeOverlay.App.PopupMenu" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:colorBackground">@color/white</item>
+    </style>
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/bg_surface</item>
+        <item name="itemIconTint">@color/selector_nav_items</item>
+        <item name="itemTextColor">@color/selector_nav_items</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <style name="Theme.ArtVista.NoActionBar" parent="Theme.ArtVista">
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+
+    <style name="Theme.ArtVista.Login" parent="Theme.ArtVista">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="actionMenuTextColor">@color/black</item>
+        <item name="android:actionMenuTextColor">@color/black</item>
+        <!-- This controls the 3-dots (overflow icon) color -->
+        <item name="android:colorControlNormal">@color/black</item>
+    </style>
+</resources>

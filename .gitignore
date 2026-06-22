@@ -1,0 +1,21 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+
+# Android
+frontend/ArtVista/.gradle/
+frontend/ArtVista/local.properties
+frontend/ArtVista/.idea/caches/
+frontend/ArtVista/.idea/libraries/
+frontend/ArtVista/.idea/modules.xml
+frontend/ArtVista/.idea/workspace.xml
+frontend/ArtVista/app/build/
+frontend/ArtVista/*.iml
+frontend/ArtVista/app/*.iml
+
+# General
+.idea/
+*.log
+uploads/

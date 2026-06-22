@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Strings -->
+    <string name="app_name">ArtVista</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="browse_artworks">Browse Artworks</string>
+    <string name="upload_artwork">Upload Artwork</string>
+    <string name="my_artworks">My Artworks</string>
+    <string name="my_orders">My Orders</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+</resources>
