@@ -1,9 +1,20 @@
 import os
+import cloudinary
+import cloudinary.uploader
 from flask import jsonify
 from werkzeug.utils import secure_filename
 from app.config import get_config
 
 config = get_config()
+
+# Initialize Cloudinary if keys are present
+if os.getenv('CLOUDINARY_CLOUD_NAME'):
+    cloudinary.config(
+        cloud_name=os.getenv('CLOUDINARY_CLOUD_NAME'),
+        api_key=os.getenv('CLOUDINARY_API_KEY'),
+        api_secret=os.getenv('CLOUDINARY_API_SECRET'),
+        secure=True
+    )
 
 class FileUtils:
     """File Upload and Management Utilities"""
@@ -15,13 +26,23 @@ class FileUtils:
     
     @staticmethod
     def save_upload_file(file, folder='artworks'):
-        """Save an uploaded file"""
+        """Save an uploaded file to Cloudinary (Production) or Locally (Dev)"""
         if not file or file.filename == '':
             return None
         
         if not FileUtils.allowed_file(file.filename):
             return None
-        
+
+        # If Cloudinary is configured, use it (Best for Deployment)
+        if os.getenv('CLOUDINARY_CLOUD_NAME'):
+            try:
+                upload_result = cloudinary.uploader.upload(file, folder=f"artvista/{folder}")
+                return upload_result['secure_url']
+            except Exception as e:
+                print(f"Cloudinary Upload Error: {str(e)}")
+                # Fallback to local if cloudinary fails
+
+        # Local Save (for development)
         filename = secure_filename(file.filename)
         timestamp = str(int(__import__('time').time()))
         filename = f"{timestamp}_{filename}"
@@ -35,6 +56,9 @@ class FileUtils:
     @staticmethod
     def delete_file(file_path):
         """Delete a file"""
+        if file_path.startswith('http'):
+            # It's a cloud URL, usually we don't delete from code in basic setups
+            return True
         try:
             if os.path.exists(file_path):
                 os.remove(file_path)

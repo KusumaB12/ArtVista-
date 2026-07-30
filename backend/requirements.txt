@@ -5,3 +5,5 @@ pyjwt==2.8.0
 flask-cors==4.0.0
 werkzeug==3.0.0
 razorpay==1.5.0
+gunicorn==21.2.0
+cloudinary==1.38.0
